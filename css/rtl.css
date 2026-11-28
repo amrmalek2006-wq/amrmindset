@@ -36,6 +36,355 @@ h6,
   font-weight: 700 !important;
 }
 
+/* AMR MINDSET Brand Logo */
+
+.navbar-brand.amr-logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    direction: ltr;
+    padding: 8px 0;
+    transition: all 0.3s ease;
+}
+
+/* AMR letters */
+.amr-mark {
+    font-family: "Cairo", sans-serif;
+    font-size: 32px;
+    font-weight: 900;
+    letter-spacing: -2px;
+    color: #ffffff;
+    line-height: 1;
+    position: relative;
+}
+
+/* =========================
+   FAQ SECTION
+========================= */
+
+.faq-section {
+    background: #f7f8fa;
+    padding: 90px 20px;
+    direction: rtl;
+}
+
+.faq-section .container {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+/* Heading */
+
+.faq-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.faq-eyebrow {
+    display: inline-block;
+    color: #d99e00;
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.faq-heading h2 {
+    color: #111;
+    font-size: 34px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.faq-heading p {
+    color: #777;
+    font-size: 17px;
+    line-height: 1.9;
+    margin: 0;
+}
+
+/* FAQ List */
+
+.faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.faq-item {
+    background: #fff;
+    border: 1px solid #e8e8e8;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: border-color 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+.faq-item[open] {
+    border-color: #ffc107;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.04);
+}
+
+/* Question */
+
+.faq-item summary {
+    list-style: none;
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+    padding: 23px 25px;
+
+    color: #171717;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.8;
+
+    transition: color 0.2s ease;
+}
+
+.faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-item summary:hover {
+    color: #d99e00;
+}
+
+/* Plus / Minus Icon */
+
+.faq-icon {
+    position: relative;
+    flex-shrink: 0;
+
+    width: 30px;
+    height: 30px;
+
+    background: #fff8df;
+    border-radius: 50%;
+}
+
+.faq-icon::before,
+.faq-icon::after {
+    content: "";
+    position: absolute;
+
+    top: 50%;
+    left: 50%;
+
+    width: 12px;
+    height: 2px;
+
+    background: #d99e00;
+    border-radius: 2px;
+
+    transform: translate(-50%, -50%);
+}
+
+.faq-icon::after {
+    transform: translate(-50%, -50%) rotate(90deg);
+    transition: transform 0.25s ease;
+}
+
+.faq-item[open] .faq-icon::after {
+    transform: translate(-50%, -50%) rotate(0deg);
+}
+
+/* Answer */
+
+.faq-answer {
+    padding: 0 25px 24px;
+    animation: faqFade 0.25s ease;
+}
+
+.faq-answer p {
+    color: #666;
+    font-size: 16px;
+    line-height: 2;
+    margin: 0;
+}
+
+@keyframes faqFade {
+    from {
+        opacity: 0;
+        transform: translateY(-5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Bottom CTA */
+
+.faq-cta {
+    text-align: center;
+    margin-top: 55px;
+    padding: 35px 20px;
+
+    background: #111;
+    border-radius: 16px;
+}
+
+.faq-cta h3 {
+    color: #fff;
+    font-size: 25px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.faq-cta p {
+    color: #bbb;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.faq-cta-btn {
+    display: inline-block;
+
+    background: #ffc107;
+    color: #111 !important;
+
+    padding: 14px 32px;
+    border-radius: 6px;
+
+    font-size: 16px;
+    font-weight: 800;
+    text-decoration: none !important;
+
+    transition: all 0.25s ease;
+}
+
+.faq-cta-btn:hover {
+    background: #e5ad00;
+    transform: translateY(-2px);
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+    .faq-section {
+        padding: 60px 16px;
+    }
+
+    .faq-heading {
+        margin-bottom: 30px;
+    }
+
+    .faq-heading h2 {
+        font-size: 27px;
+        line-height: 1.6;
+    }
+
+    .faq-heading p {
+        font-size: 15px;
+    }
+
+    .faq-list {
+        gap: 10px;
+    }
+
+    .faq-item {
+        border-radius: 10px;
+    }
+
+    .faq-item summary {
+        padding: 17px 16px;
+        font-size: 15px;
+        line-height: 1.8;
+        gap: 12px;
+    }
+
+    .faq-icon {
+        width: 27px;
+        height: 27px;
+    }
+
+    .faq-answer {
+        padding: 0 16px 18px;
+    }
+
+    .faq-answer p {
+        font-size: 14px;
+        line-height: 2;
+    }
+
+    .faq-cta {
+        margin-top: 35px;
+        padding: 30px 18px;
+    }
+
+    .faq-cta h3 {
+        font-size: 22px;
+    }
+
+    .faq-cta p {
+        font-size: 14px;
+    }
+
+    .faq-cta-btn {
+        display: block;
+        width: 100%;
+        padding: 15px 18px;
+    }
+}
+
+/* Yellow accent */
+.amr-mark::after {
+    content: "";
+    position: absolute;
+    width: 7px;
+    height: 7px;
+    background: #FFC107;
+    border-radius: 50%;
+    top: 2px;
+    right: -5px;
+}
+
+/* MINDSET text */
+.amr-name {
+    font-family: "Cairo", sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #FFC107;
+    border-left: 1px solid rgba(255, 193, 7, 0.4);
+    padding-left: 12px;
+    line-height: 1.4;
+}
+
+/* Hover effect */
+.navbar-brand.amr-logo:hover .amr-mark {
+    color: #FFC107;
+}
+
+.navbar-brand.amr-logo:hover .amr-name {
+    color: #ffffff;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .navbar-brand.amr-logo {
+        gap: 9px;
+    }
+
+    .amr-mark {
+        font-size: 28px;
+    }
+
+    .amr-name {
+        font-size: 11px;
+        letter-spacing: 2px;
+        padding-left: 9px;
+    }
+}
+
 /* Base text direction (Bootstrap reboot hardcodes text-align:left on body) */
 body {
   text-align: right;
