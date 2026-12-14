@@ -145,7 +145,12 @@ h6,
 
     transition: color 0.2s ease;
 }
-
+.ex-btn{
+  padding: 12px;
+  color: red;
+  border-radius: 25px;
+  border: 1px red solid;
+}
 .faq-item summary::-webkit-details-marker {
     display: none;
 }
